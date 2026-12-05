@@ -10,7 +10,7 @@
     nixpkgs-unstable.follows = "channels/nixpkgs-unstable";
 
     homelab-contracts = {
-      url = "github:dryvist/homelab-contracts?ref=v5";
+      url = "github:jpe-ansible/homelab-contracts";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -28,8 +28,7 @@
       url = "github:cachix/git-hooks.nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Sources the org-wide zizmor.yml policy. JacobPEvans/.github#5 merged,
-    # so this tracks the default branch.
+    # Sources the org-wide zizmor.yml policy.
     dryvist-github = {
       url = "github:JacobPEvans/.github?ref=v1";
       flake = false;
